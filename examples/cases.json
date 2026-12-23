@@ -1,0 +1,1 @@
+[{"claim":"No fracture was found","span":"No fracture was found","expected":"supported"},{"claim":"A fracture was found","span":"No fracture was found","expected":"contradiction_risk"}]
