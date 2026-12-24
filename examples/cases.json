@@ -1,1 +1,101 @@
-[{"claim":"No fracture was found","span":"No fracture was found","expected":"supported"},{"claim":"A fracture was found","span":"No fracture was found","expected":"contradiction_risk"}]
+{
+  "source": "The patient attended on 12 March. No fracture was found. Review in 6 weeks. Dose 5 mg daily. The scan may show early arthritis. Blood pressure was 120 over 80. Fee was 1,000 pounds, payable in 30 days.",
+  "cases": [
+    {
+      "claim": "No fracture was found",
+      "span": "No fracture was found",
+      "source": "The patient attended on 12 March. No fracture was found. Review in 6 weeks. Dose 5 mg daily. The scan may show early arthritis. Blood pressure was 120 over 80. Fee was 1,000 pounds, payable in 30 days.",
+      "expected": "supported"
+    },
+    {
+      "claim": "A fracture was found",
+      "span": "No fracture was found",
+      "source": "The patient attended on 12 March. No fracture was found. Review in 6 weeks. Dose 5 mg daily. The scan may show early arthritis. Blood pressure was 120 over 80. Fee was 1,000 pounds, payable in 30 days.",
+      "expected": "contradiction_risk"
+    },
+    {
+      "claim": "Review in 6 weeks",
+      "span": "Review in 6 weeks",
+      "source": "The patient attended on 12 March. No fracture was found. Review in 6 weeks. Dose 5 mg daily. The scan may show early arthritis. Blood pressure was 120 over 80. Fee was 1,000 pounds, payable in 30 days.",
+      "expected": "supported"
+    },
+    {
+      "claim": "Review in 6 months",
+      "span": "Review in 6 weeks",
+      "source": "The patient attended on 12 March. No fracture was found. Review in 6 weeks. Dose 5 mg daily. The scan may show early arthritis. Blood pressure was 120 over 80. Fee was 1,000 pounds, payable in 30 days.",
+      "expected": "contradiction_risk"
+    },
+    {
+      "claim": "Dose 5 mg daily",
+      "span": "Dose 5 mg daily",
+      "source": "The patient attended on 12 March. No fracture was found. Review in 6 weeks. Dose 5 mg daily. The scan may show early arthritis. Blood pressure was 120 over 80. Fee was 1,000 pounds, payable in 30 days.",
+      "expected": "supported"
+    },
+    {
+      "claim": "Dose 50 mg daily",
+      "span": "Dose 5 mg daily",
+      "source": "The patient attended on 12 March. No fracture was found. Review in 6 weeks. Dose 5 mg daily. The scan may show early arthritis. Blood pressure was 120 over 80. Fee was 1,000 pounds, payable in 30 days.",
+      "expected": "contradiction_risk"
+    },
+    {
+      "claim": "Dose 5 g daily",
+      "span": "Dose 5 mg daily",
+      "source": "The patient attended on 12 March. No fracture was found. Review in 6 weeks. Dose 5 mg daily. The scan may show early arthritis. Blood pressure was 120 over 80. Fee was 1,000 pounds, payable in 30 days.",
+      "expected": "contradiction_risk"
+    },
+    {
+      "claim": "The scan may show early arthritis",
+      "span": "The scan may show early arthritis",
+      "source": "The patient attended on 12 March. No fracture was found. Review in 6 weeks. Dose 5 mg daily. The scan may show early arthritis. Blood pressure was 120 over 80. Fee was 1,000 pounds, payable in 30 days.",
+      "expected": "supported"
+    },
+    {
+      "claim": "The scan shows early arthritis",
+      "span": "The scan may show early arthritis",
+      "source": "The patient attended on 12 March. No fracture was found. Review in 6 weeks. Dose 5 mg daily. The scan may show early arthritis. Blood pressure was 120 over 80. Fee was 1,000 pounds, payable in 30 days.",
+      "expected": "weak"
+    },
+    {
+      "claim": "Surgery is booked",
+      "span": "Surgery is booked",
+      "source": "The patient attended on 12 March. No fracture was found. Review in 6 weeks. Dose 5 mg daily. The scan may show early arthritis. Blood pressure was 120 over 80. Fee was 1,000 pounds, payable in 30 days.",
+      "expected": "unsupported"
+    },
+    {
+      "claim": "Blood pressure was 120 over 80",
+      "span": "Blood pressure was 120 over 80",
+      "source": "The patient attended on 12 March. No fracture was found. Review in 6 weeks. Dose 5 mg daily. The scan may show early arthritis. Blood pressure was 120 over 80. Fee was 1,000 pounds, payable in 30 days.",
+      "expected": "supported"
+    },
+    {
+      "claim": "Blood pressure was 140 over 80",
+      "span": "Blood pressure was 120 over 80",
+      "source": "The patient attended on 12 March. No fracture was found. Review in 6 weeks. Dose 5 mg daily. The scan may show early arthritis. Blood pressure was 120 over 80. Fee was 1,000 pounds, payable in 30 days.",
+      "expected": "contradiction_risk"
+    },
+    {
+      "claim": "Fee was 1000 pounds",
+      "span": "Fee was 1,000 pounds",
+      "source": "The patient attended on 12 March. No fracture was found. Review in 6 weeks. Dose 5 mg daily. The scan may show early arthritis. Blood pressure was 120 over 80. Fee was 1,000 pounds, payable in 30 days.",
+      "expected": "supported"
+    },
+    {
+      "claim": "Attended on 12 March",
+      "span": "attended   on 12 March",
+      "source": "The patient attended on 12 March. No fracture was found. Review in 6 weeks. Dose 5 mg daily. The scan may show early arthritis. Blood pressure was 120 over 80. Fee was 1,000 pounds, payable in 30 days.",
+      "expected": "supported"
+    },
+    {
+      "claim": "Patient was discharged home",
+      "span": "The patient attended on 12 March",
+      "source": "The patient attended on 12 March. No fracture was found. Review in 6 weeks. Dose 5 mg daily. The scan may show early arthritis. Blood pressure was 120 over 80. Fee was 1,000 pounds, payable in 30 days.",
+      "expected": "unsupported"
+    },
+    {
+      "claim": "No review is needed",
+      "span": "Review in 6 weeks",
+      "source": "The patient attended on 12 March. No fracture was found. Review in 6 weeks. Dose 5 mg daily. The scan may show early arthritis. Blood pressure was 120 over 80. Fee was 1,000 pounds, payable in 30 days.",
+      "expected": "unsupported"
+    }
+  ]
+}
