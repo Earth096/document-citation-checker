@@ -4,10 +4,13 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "document-citation-checker"
-version = "0.2.0"
+version = "0.3.0"
 description = "Verify generated claims against source spans, flag unsupported and contradictory citations"
 requires-python = ">=3.10"
 dependencies = []
+
+[project.scripts]
+citation-checker = "citation_checker:main"
 
 [tool.setuptools]
 py-modules = ["citation_checker"]
@@ -17,3 +20,11 @@ py-modules = ["citation_checker"]
 
 [tool.pytest.ini_options]
 testpaths = ["tests"]
+pythonpath = ["src"]
+
+[tool.ruff]
+line-length = 88
+target-version = "py310"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "UP", "B"]

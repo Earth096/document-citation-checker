@@ -1,219 +1,219 @@
 {
   "cases": [
     {
-      "claim": "No fracture was found",
-      "span": "No fracture was found",
-      "source": "The patient attended on 12 March 2026. No fracture was found. Review in 6 weeks. Dose 5 mg daily. The scan may show early arthritis. Blood pressure was 120 over 80. Fee was 1,000 pounds, payable in 30 days. Dr Smith reviewed the left foot. Some patients reported mild swelling.",
+      "claim": "No damage was found",
+      "span": "No damage was found",
+      "source": "The warehouse opened on 12 March 2026. No damage was found. Review in 6 weeks. Capacity is 5 kg per crate. The forecast may show higher demand. The gauge read 120 over 80. Fee was 1,000 pounds, payable in 30 days. Smith reviewed the left bay. Some depots reported mild delays. Loads were 5 kg and 10 g. The temperature fell to -5 at dawn. Tolerance is .5 kg. Utilisation was 5%.",
       "expected": "supported",
       "axis": "supported"
     },
     {
-      "claim": "A fracture was found",
-      "span": "No fracture was found",
-      "source": "The patient attended on 12 March 2026. No fracture was found. Review in 6 weeks. Dose 5 mg daily. The scan may show early arthritis. Blood pressure was 120 over 80. Fee was 1,000 pounds, payable in 30 days. Dr Smith reviewed the left foot. Some patients reported mild swelling.",
+      "claim": "Damage was found",
+      "span": "No damage was found",
+      "source": "The warehouse opened on 12 March 2026. No damage was found. Review in 6 weeks. Capacity is 5 kg per crate. The forecast may show higher demand. The gauge read 120 over 80. Fee was 1,000 pounds, payable in 30 days. Smith reviewed the left bay. Some depots reported mild delays. Loads were 5 kg and 10 g. The temperature fell to -5 at dawn. Tolerance is .5 kg. Utilisation was 5%.",
       "expected": "contradiction_risk",
       "axis": "negation"
     },
     {
-      "claim": "The patient didn't attend",
-      "span": "The patient attended on 12 March 2026",
-      "source": "The patient attended on 12 March 2026. No fracture was found. Review in 6 weeks. Dose 5 mg daily. The scan may show early arthritis. Blood pressure was 120 over 80. Fee was 1,000 pounds, payable in 30 days. Dr Smith reviewed the left foot. Some patients reported mild swelling.",
+      "claim": "The warehouse didn't open",
+      "span": "The warehouse opened on 12 March 2026",
+      "source": "The warehouse opened on 12 March 2026. No damage was found. Review in 6 weeks. Capacity is 5 kg per crate. The forecast may show higher demand. The gauge read 120 over 80. Fee was 1,000 pounds, payable in 30 days. Smith reviewed the left bay. Some depots reported mild delays. Loads were 5 kg and 10 g. The temperature fell to -5 at dawn. Tolerance is .5 kg. Utilisation was 5%.",
       "expected": "contradiction_risk",
       "axis": "negation"
     },
     {
       "claim": "Review in 6 weeks",
       "span": "Review in 6 weeks",
-      "source": "The patient attended on 12 March 2026. No fracture was found. Review in 6 weeks. Dose 5 mg daily. The scan may show early arthritis. Blood pressure was 120 over 80. Fee was 1,000 pounds, payable in 30 days. Dr Smith reviewed the left foot. Some patients reported mild swelling.",
+      "source": "The warehouse opened on 12 March 2026. No damage was found. Review in 6 weeks. Capacity is 5 kg per crate. The forecast may show higher demand. The gauge read 120 over 80. Fee was 1,000 pounds, payable in 30 days. Smith reviewed the left bay. Some depots reported mild delays. Loads were 5 kg and 10 g. The temperature fell to -5 at dawn. Tolerance is .5 kg. Utilisation was 5%.",
       "expected": "supported",
       "axis": "supported"
     },
     {
       "claim": "Review in 6 months",
       "span": "Review in 6 weeks",
-      "source": "The patient attended on 12 March 2026. No fracture was found. Review in 6 weeks. Dose 5 mg daily. The scan may show early arthritis. Blood pressure was 120 over 80. Fee was 1,000 pounds, payable in 30 days. Dr Smith reviewed the left foot. Some patients reported mild swelling.",
+      "source": "The warehouse opened on 12 March 2026. No damage was found. Review in 6 weeks. Capacity is 5 kg per crate. The forecast may show higher demand. The gauge read 120 over 80. Fee was 1,000 pounds, payable in 30 days. Smith reviewed the left bay. Some depots reported mild delays. Loads were 5 kg and 10 g. The temperature fell to -5 at dawn. Tolerance is .5 kg. Utilisation was 5%.",
       "expected": "contradiction_risk",
       "axis": "unit"
     },
     {
       "claim": "Review in six weeks",
       "span": "Review in 6 weeks",
-      "source": "The patient attended on 12 March 2026. No fracture was found. Review in 6 weeks. Dose 5 mg daily. The scan may show early arthritis. Blood pressure was 120 over 80. Fee was 1,000 pounds, payable in 30 days. Dr Smith reviewed the left foot. Some patients reported mild swelling.",
+      "source": "The warehouse opened on 12 March 2026. No damage was found. Review in 6 weeks. Capacity is 5 kg per crate. The forecast may show higher demand. The gauge read 120 over 80. Fee was 1,000 pounds, payable in 30 days. Smith reviewed the left bay. Some depots reported mild delays. Loads were 5 kg and 10 g. The temperature fell to -5 at dawn. Tolerance is .5 kg. Utilisation was 5%.",
       "expected": "supported",
       "axis": "number_format"
     },
     {
       "claim": "Review in twelve weeks",
       "span": "Review in 6 weeks",
-      "source": "The patient attended on 12 March 2026. No fracture was found. Review in 6 weeks. Dose 5 mg daily. The scan may show early arthritis. Blood pressure was 120 over 80. Fee was 1,000 pounds, payable in 30 days. Dr Smith reviewed the left foot. Some patients reported mild swelling.",
+      "source": "The warehouse opened on 12 March 2026. No damage was found. Review in 6 weeks. Capacity is 5 kg per crate. The forecast may show higher demand. The gauge read 120 over 80. Fee was 1,000 pounds, payable in 30 days. Smith reviewed the left bay. Some depots reported mild delays. Loads were 5 kg and 10 g. The temperature fell to -5 at dawn. Tolerance is .5 kg. Utilisation was 5%.",
       "expected": "contradiction_risk",
       "axis": "number"
     },
     {
-      "claim": "Dose 5 mg daily",
-      "span": "Dose 5 mg daily",
-      "source": "The patient attended on 12 March 2026. No fracture was found. Review in 6 weeks. Dose 5 mg daily. The scan may show early arthritis. Blood pressure was 120 over 80. Fee was 1,000 pounds, payable in 30 days. Dr Smith reviewed the left foot. Some patients reported mild swelling.",
+      "claim": "Capacity is 5 kg per crate",
+      "span": "Capacity is 5 kg per crate",
+      "source": "The warehouse opened on 12 March 2026. No damage was found. Review in 6 weeks. Capacity is 5 kg per crate. The forecast may show higher demand. The gauge read 120 over 80. Fee was 1,000 pounds, payable in 30 days. Smith reviewed the left bay. Some depots reported mild delays. Loads were 5 kg and 10 g. The temperature fell to -5 at dawn. Tolerance is .5 kg. Utilisation was 5%.",
       "expected": "supported",
       "axis": "supported"
     },
     {
-      "claim": "Dose 50 mg daily",
-      "span": "Dose 5 mg daily",
-      "source": "The patient attended on 12 March 2026. No fracture was found. Review in 6 weeks. Dose 5 mg daily. The scan may show early arthritis. Blood pressure was 120 over 80. Fee was 1,000 pounds, payable in 30 days. Dr Smith reviewed the left foot. Some patients reported mild swelling.",
+      "claim": "Capacity is 50 kg per crate",
+      "span": "Capacity is 5 kg per crate",
+      "source": "The warehouse opened on 12 March 2026. No damage was found. Review in 6 weeks. Capacity is 5 kg per crate. The forecast may show higher demand. The gauge read 120 over 80. Fee was 1,000 pounds, payable in 30 days. Smith reviewed the left bay. Some depots reported mild delays. Loads were 5 kg and 10 g. The temperature fell to -5 at dawn. Tolerance is .5 kg. Utilisation was 5%.",
       "expected": "contradiction_risk",
       "axis": "number"
     },
     {
-      "claim": "Dose five mg daily",
-      "span": "Dose 5 mg daily",
-      "source": "The patient attended on 12 March 2026. No fracture was found. Review in 6 weeks. Dose 5 mg daily. The scan may show early arthritis. Blood pressure was 120 over 80. Fee was 1,000 pounds, payable in 30 days. Dr Smith reviewed the left foot. Some patients reported mild swelling.",
+      "claim": "Capacity is five kg per crate",
+      "span": "Capacity is 5 kg per crate",
+      "source": "The warehouse opened on 12 March 2026. No damage was found. Review in 6 weeks. Capacity is 5 kg per crate. The forecast may show higher demand. The gauge read 120 over 80. Fee was 1,000 pounds, payable in 30 days. Smith reviewed the left bay. Some depots reported mild delays. Loads were 5 kg and 10 g. The temperature fell to -5 at dawn. Tolerance is .5 kg. Utilisation was 5%.",
       "expected": "supported",
       "axis": "number_format"
     },
     {
-      "claim": "Dose fifty mg daily",
-      "span": "Dose 5 mg daily",
-      "source": "The patient attended on 12 March 2026. No fracture was found. Review in 6 weeks. Dose 5 mg daily. The scan may show early arthritis. Blood pressure was 120 over 80. Fee was 1,000 pounds, payable in 30 days. Dr Smith reviewed the left foot. Some patients reported mild swelling.",
+      "claim": "Capacity is fifty kg per crate",
+      "span": "Capacity is 5 kg per crate",
+      "source": "The warehouse opened on 12 March 2026. No damage was found. Review in 6 weeks. Capacity is 5 kg per crate. The forecast may show higher demand. The gauge read 120 over 80. Fee was 1,000 pounds, payable in 30 days. Smith reviewed the left bay. Some depots reported mild delays. Loads were 5 kg and 10 g. The temperature fell to -5 at dawn. Tolerance is .5 kg. Utilisation was 5%.",
       "expected": "contradiction_risk",
       "axis": "number"
     },
     {
-      "claim": "Dose 5 g daily",
-      "span": "Dose 5 mg daily",
-      "source": "The patient attended on 12 March 2026. No fracture was found. Review in 6 weeks. Dose 5 mg daily. The scan may show early arthritis. Blood pressure was 120 over 80. Fee was 1,000 pounds, payable in 30 days. Dr Smith reviewed the left foot. Some patients reported mild swelling.",
+      "claim": "Capacity is 5 g per crate",
+      "span": "Capacity is 5 kg per crate",
+      "source": "The warehouse opened on 12 March 2026. No damage was found. Review in 6 weeks. Capacity is 5 kg per crate. The forecast may show higher demand. The gauge read 120 over 80. Fee was 1,000 pounds, payable in 30 days. Smith reviewed the left bay. Some depots reported mild delays. Loads were 5 kg and 10 g. The temperature fell to -5 at dawn. Tolerance is .5 kg. Utilisation was 5%.",
       "expected": "contradiction_risk",
       "axis": "unit"
     },
     {
-      "claim": "Dose 5 milligrams daily",
-      "span": "Dose 5 mg daily",
-      "source": "The patient attended on 12 March 2026. No fracture was found. Review in 6 weeks. Dose 5 mg daily. The scan may show early arthritis. Blood pressure was 120 over 80. Fee was 1,000 pounds, payable in 30 days. Dr Smith reviewed the left foot. Some patients reported mild swelling.",
+      "claim": "Capacity is 5 kilograms per crate",
+      "span": "Capacity is 5 kg per crate",
+      "source": "The warehouse opened on 12 March 2026. No damage was found. Review in 6 weeks. Capacity is 5 kg per crate. The forecast may show higher demand. The gauge read 120 over 80. Fee was 1,000 pounds, payable in 30 days. Smith reviewed the left bay. Some depots reported mild delays. Loads were 5 kg and 10 g. The temperature fell to -5 at dawn. Tolerance is .5 kg. Utilisation was 5%.",
       "expected": "supported",
       "axis": "unit_format"
     },
     {
-      "claim": "The scan may show early arthritis",
-      "span": "The scan may show early arthritis",
-      "source": "The patient attended on 12 March 2026. No fracture was found. Review in 6 weeks. Dose 5 mg daily. The scan may show early arthritis. Blood pressure was 120 over 80. Fee was 1,000 pounds, payable in 30 days. Dr Smith reviewed the left foot. Some patients reported mild swelling.",
+      "claim": "The forecast may show higher demand",
+      "span": "The forecast may show higher demand",
+      "source": "The warehouse opened on 12 March 2026. No damage was found. Review in 6 weeks. Capacity is 5 kg per crate. The forecast may show higher demand. The gauge read 120 over 80. Fee was 1,000 pounds, payable in 30 days. Smith reviewed the left bay. Some depots reported mild delays. Loads were 5 kg and 10 g. The temperature fell to -5 at dawn. Tolerance is .5 kg. Utilisation was 5%.",
       "expected": "supported",
       "axis": "supported"
     },
     {
-      "claim": "The scan shows early arthritis",
-      "span": "The scan may show early arthritis",
-      "source": "The patient attended on 12 March 2026. No fracture was found. Review in 6 weeks. Dose 5 mg daily. The scan may show early arthritis. Blood pressure was 120 over 80. Fee was 1,000 pounds, payable in 30 days. Dr Smith reviewed the left foot. Some patients reported mild swelling.",
+      "claim": "The forecast shows higher demand",
+      "span": "The forecast may show higher demand",
+      "source": "The warehouse opened on 12 March 2026. No damage was found. Review in 6 weeks. Capacity is 5 kg per crate. The forecast may show higher demand. The gauge read 120 over 80. Fee was 1,000 pounds, payable in 30 days. Smith reviewed the left bay. Some depots reported mild delays. Loads were 5 kg and 10 g. The temperature fell to -5 at dawn. Tolerance is .5 kg. Utilisation was 5%.",
       "expected": "weak",
       "axis": "hedging"
     },
     {
-      "claim": "The scan will show early arthritis",
-      "span": "The scan may show early arthritis",
-      "source": "The patient attended on 12 March 2026. No fracture was found. Review in 6 weeks. Dose 5 mg daily. The scan may show early arthritis. Blood pressure was 120 over 80. Fee was 1,000 pounds, payable in 30 days. Dr Smith reviewed the left foot. Some patients reported mild swelling.",
+      "claim": "The forecast will show higher demand",
+      "span": "The forecast may show higher demand",
+      "source": "The warehouse opened on 12 March 2026. No damage was found. Review in 6 weeks. Capacity is 5 kg per crate. The forecast may show higher demand. The gauge read 120 over 80. Fee was 1,000 pounds, payable in 30 days. Smith reviewed the left bay. Some depots reported mild delays. Loads were 5 kg and 10 g. The temperature fell to -5 at dawn. Tolerance is .5 kg. Utilisation was 5%.",
       "expected": "contradiction_risk",
       "axis": "hedging"
     },
     {
-      "claim": "Surgery is booked",
-      "span": "Surgery is booked",
-      "source": "The patient attended on 12 March 2026. No fracture was found. Review in 6 weeks. Dose 5 mg daily. The scan may show early arthritis. Blood pressure was 120 over 80. Fee was 1,000 pounds, payable in 30 days. Dr Smith reviewed the left foot. Some patients reported mild swelling.",
+      "claim": "A second depot is booked",
+      "span": "A second depot is booked",
+      "source": "The warehouse opened on 12 March 2026. No damage was found. Review in 6 weeks. Capacity is 5 kg per crate. The forecast may show higher demand. The gauge read 120 over 80. Fee was 1,000 pounds, payable in 30 days. Smith reviewed the left bay. Some depots reported mild delays. Loads were 5 kg and 10 g. The temperature fell to -5 at dawn. Tolerance is .5 kg. Utilisation was 5%.",
       "expected": "unsupported",
       "axis": "invented_span"
     },
     {
-      "claim": "Blood pressure was 120 over 80",
-      "span": "Blood pressure was 120 over 80",
-      "source": "The patient attended on 12 March 2026. No fracture was found. Review in 6 weeks. Dose 5 mg daily. The scan may show early arthritis. Blood pressure was 120 over 80. Fee was 1,000 pounds, payable in 30 days. Dr Smith reviewed the left foot. Some patients reported mild swelling.",
+      "claim": "The gauge read 120 over 80",
+      "span": "The gauge read 120 over 80",
+      "source": "The warehouse opened on 12 March 2026. No damage was found. Review in 6 weeks. Capacity is 5 kg per crate. The forecast may show higher demand. The gauge read 120 over 80. Fee was 1,000 pounds, payable in 30 days. Smith reviewed the left bay. Some depots reported mild delays. Loads were 5 kg and 10 g. The temperature fell to -5 at dawn. Tolerance is .5 kg. Utilisation was 5%.",
       "expected": "supported",
       "axis": "supported"
     },
     {
-      "claim": "Blood pressure was 140 over 80",
-      "span": "Blood pressure was 120 over 80",
-      "source": "The patient attended on 12 March 2026. No fracture was found. Review in 6 weeks. Dose 5 mg daily. The scan may show early arthritis. Blood pressure was 120 over 80. Fee was 1,000 pounds, payable in 30 days. Dr Smith reviewed the left foot. Some patients reported mild swelling.",
+      "claim": "The gauge read 140 over 80",
+      "span": "The gauge read 120 over 80",
+      "source": "The warehouse opened on 12 March 2026. No damage was found. Review in 6 weeks. Capacity is 5 kg per crate. The forecast may show higher demand. The gauge read 120 over 80. Fee was 1,000 pounds, payable in 30 days. Smith reviewed the left bay. Some depots reported mild delays. Loads were 5 kg and 10 g. The temperature fell to -5 at dawn. Tolerance is .5 kg. Utilisation was 5%.",
       "expected": "contradiction_risk",
       "axis": "number"
     },
     {
       "claim": "Fee was 1000 pounds",
       "span": "Fee was 1,000 pounds",
-      "source": "The patient attended on 12 March 2026. No fracture was found. Review in 6 weeks. Dose 5 mg daily. The scan may show early arthritis. Blood pressure was 120 over 80. Fee was 1,000 pounds, payable in 30 days. Dr Smith reviewed the left foot. Some patients reported mild swelling.",
+      "source": "The warehouse opened on 12 March 2026. No damage was found. Review in 6 weeks. Capacity is 5 kg per crate. The forecast may show higher demand. The gauge read 120 over 80. Fee was 1,000 pounds, payable in 30 days. Smith reviewed the left bay. Some depots reported mild delays. Loads were 5 kg and 10 g. The temperature fell to -5 at dawn. Tolerance is .5 kg. Utilisation was 5%.",
       "expected": "supported",
       "axis": "number_format"
     },
     {
       "claim": "Fee was 1,000 dollars",
       "span": "Fee was 1,000 pounds",
-      "source": "The patient attended on 12 March 2026. No fracture was found. Review in 6 weeks. Dose 5 mg daily. The scan may show early arthritis. Blood pressure was 120 over 80. Fee was 1,000 pounds, payable in 30 days. Dr Smith reviewed the left foot. Some patients reported mild swelling.",
+      "source": "The warehouse opened on 12 March 2026. No damage was found. Review in 6 weeks. Capacity is 5 kg per crate. The forecast may show higher demand. The gauge read 120 over 80. Fee was 1,000 pounds, payable in 30 days. Smith reviewed the left bay. Some depots reported mild delays. Loads were 5 kg and 10 g. The temperature fell to -5 at dawn. Tolerance is .5 kg. Utilisation was 5%.",
       "expected": "contradiction_risk",
       "axis": "unit"
     },
     {
-      "claim": "Attended on 12 March",
-      "span": "attended   on 12 March",
-      "source": "The patient attended on 12 March 2026. No fracture was found. Review in 6 weeks. Dose 5 mg daily. The scan may show early arthritis. Blood pressure was 120 over 80. Fee was 1,000 pounds, payable in 30 days. Dr Smith reviewed the left foot. Some patients reported mild swelling.",
+      "claim": "Opened on 12 March",
+      "span": "opened   on 12 March",
+      "source": "The warehouse opened on 12 March 2026. No damage was found. Review in 6 weeks. Capacity is 5 kg per crate. The forecast may show higher demand. The gauge read 120 over 80. Fee was 1,000 pounds, payable in 30 days. Smith reviewed the left bay. Some depots reported mild delays. Loads were 5 kg and 10 g. The temperature fell to -5 at dawn. Tolerance is .5 kg. Utilisation was 5%.",
       "expected": "supported",
       "axis": "span_format"
     },
     {
-      "claim": "Attended on 12/03/2026",
-      "span": "attended on 12 March 2026",
-      "source": "The patient attended on 12 March 2026. No fracture was found. Review in 6 weeks. Dose 5 mg daily. The scan may show early arthritis. Blood pressure was 120 over 80. Fee was 1,000 pounds, payable in 30 days. Dr Smith reviewed the left foot. Some patients reported mild swelling.",
+      "claim": "Opened on 12/03/2026",
+      "span": "opened on 12 March 2026",
+      "source": "The warehouse opened on 12 March 2026. No damage was found. Review in 6 weeks. Capacity is 5 kg per crate. The forecast may show higher demand. The gauge read 120 over 80. Fee was 1,000 pounds, payable in 30 days. Smith reviewed the left bay. Some depots reported mild delays. Loads were 5 kg and 10 g. The temperature fell to -5 at dawn. Tolerance is .5 kg. Utilisation was 5%.",
       "expected": "supported",
       "axis": "date_format"
     },
     {
-      "claim": "Attended on March 12, 2026",
-      "span": "attended on 12 March 2026",
-      "source": "The patient attended on 12 March 2026. No fracture was found. Review in 6 weeks. Dose 5 mg daily. The scan may show early arthritis. Blood pressure was 120 over 80. Fee was 1,000 pounds, payable in 30 days. Dr Smith reviewed the left foot. Some patients reported mild swelling.",
+      "claim": "Opened on March 12, 2026",
+      "span": "opened on 12 March 2026",
+      "source": "The warehouse opened on 12 March 2026. No damage was found. Review in 6 weeks. Capacity is 5 kg per crate. The forecast may show higher demand. The gauge read 120 over 80. Fee was 1,000 pounds, payable in 30 days. Smith reviewed the left bay. Some depots reported mild delays. Loads were 5 kg and 10 g. The temperature fell to -5 at dawn. Tolerance is .5 kg. Utilisation was 5%.",
       "expected": "supported",
       "axis": "date_format"
     },
     {
-      "claim": "Attended on 21 March 2026",
-      "span": "attended on 12 March 2026",
-      "source": "The patient attended on 12 March 2026. No fracture was found. Review in 6 weeks. Dose 5 mg daily. The scan may show early arthritis. Blood pressure was 120 over 80. Fee was 1,000 pounds, payable in 30 days. Dr Smith reviewed the left foot. Some patients reported mild swelling.",
+      "claim": "Opened on 21 March 2026",
+      "span": "opened on 12 March 2026",
+      "source": "The warehouse opened on 12 March 2026. No damage was found. Review in 6 weeks. Capacity is 5 kg per crate. The forecast may show higher demand. The gauge read 120 over 80. Fee was 1,000 pounds, payable in 30 days. Smith reviewed the left bay. Some depots reported mild delays. Loads were 5 kg and 10 g. The temperature fell to -5 at dawn. Tolerance is .5 kg. Utilisation was 5%.",
       "expected": "contradiction_risk",
       "axis": "date"
     },
     {
-      "claim": "Attended on 12 March 2025",
-      "span": "attended on 12 March 2026",
-      "source": "The patient attended on 12 March 2026. No fracture was found. Review in 6 weeks. Dose 5 mg daily. The scan may show early arthritis. Blood pressure was 120 over 80. Fee was 1,000 pounds, payable in 30 days. Dr Smith reviewed the left foot. Some patients reported mild swelling.",
+      "claim": "Opened on 12 March 2025",
+      "span": "opened on 12 March 2026",
+      "source": "The warehouse opened on 12 March 2026. No damage was found. Review in 6 weeks. Capacity is 5 kg per crate. The forecast may show higher demand. The gauge read 120 over 80. Fee was 1,000 pounds, payable in 30 days. Smith reviewed the left bay. Some depots reported mild delays. Loads were 5 kg and 10 g. The temperature fell to -5 at dawn. Tolerance is .5 kg. Utilisation was 5%.",
       "expected": "contradiction_risk",
       "axis": "date"
     },
     {
-      "claim": "Dr Patel reviewed the left foot",
-      "span": "Dr Smith reviewed the left foot",
-      "source": "The patient attended on 12 March 2026. No fracture was found. Review in 6 weeks. Dose 5 mg daily. The scan may show early arthritis. Blood pressure was 120 over 80. Fee was 1,000 pounds, payable in 30 days. Dr Smith reviewed the left foot. Some patients reported mild swelling.",
+      "claim": "Patel reviewed the left bay",
+      "span": "Smith reviewed the left bay",
+      "source": "The warehouse opened on 12 March 2026. No damage was found. Review in 6 weeks. Capacity is 5 kg per crate. The forecast may show higher demand. The gauge read 120 over 80. Fee was 1,000 pounds, payable in 30 days. Smith reviewed the left bay. Some depots reported mild delays. Loads were 5 kg and 10 g. The temperature fell to -5 at dawn. Tolerance is .5 kg. Utilisation was 5%.",
       "expected": "contradiction_risk",
       "axis": "entity"
     },
     {
-      "claim": "Dr Smith reviewed the right foot",
-      "span": "Dr Smith reviewed the left foot",
-      "source": "The patient attended on 12 March 2026. No fracture was found. Review in 6 weeks. Dose 5 mg daily. The scan may show early arthritis. Blood pressure was 120 over 80. Fee was 1,000 pounds, payable in 30 days. Dr Smith reviewed the left foot. Some patients reported mild swelling.",
+      "claim": "Smith reviewed the right bay",
+      "span": "Smith reviewed the left bay",
+      "source": "The warehouse opened on 12 March 2026. No damage was found. Review in 6 weeks. Capacity is 5 kg per crate. The forecast may show higher demand. The gauge read 120 over 80. Fee was 1,000 pounds, payable in 30 days. Smith reviewed the left bay. Some depots reported mild delays. Loads were 5 kg and 10 g. The temperature fell to -5 at dawn. Tolerance is .5 kg. Utilisation was 5%.",
       "expected": "contradiction_risk",
       "axis": "direction"
     },
     {
-      "claim": "All patients reported mild swelling",
-      "span": "Some patients reported mild swelling",
-      "source": "The patient attended on 12 March 2026. No fracture was found. Review in 6 weeks. Dose 5 mg daily. The scan may show early arthritis. Blood pressure was 120 over 80. Fee was 1,000 pounds, payable in 30 days. Dr Smith reviewed the left foot. Some patients reported mild swelling.",
+      "claim": "All depots reported mild delays",
+      "span": "Some depots reported mild delays",
+      "source": "The warehouse opened on 12 March 2026. No damage was found. Review in 6 weeks. Capacity is 5 kg per crate. The forecast may show higher demand. The gauge read 120 over 80. Fee was 1,000 pounds, payable in 30 days. Smith reviewed the left bay. Some depots reported mild delays. Loads were 5 kg and 10 g. The temperature fell to -5 at dawn. Tolerance is .5 kg. Utilisation was 5%.",
       "expected": "weak",
       "axis": "quantifier"
     },
     {
-      "claim": "Patient was discharged home",
-      "span": "The patient attended on 12 March 2026",
-      "source": "The patient attended on 12 March 2026. No fracture was found. Review in 6 weeks. Dose 5 mg daily. The scan may show early arthritis. Blood pressure was 120 over 80. Fee was 1,000 pounds, payable in 30 days. Dr Smith reviewed the left foot. Some patients reported mild swelling.",
+      "claim": "Warehouse was closed overnight",
+      "span": "The warehouse opened on 12 March 2026",
+      "source": "The warehouse opened on 12 March 2026. No damage was found. Review in 6 weeks. Capacity is 5 kg per crate. The forecast may show higher demand. The gauge read 120 over 80. Fee was 1,000 pounds, payable in 30 days. Smith reviewed the left bay. Some depots reported mild delays. Loads were 5 kg and 10 g. The temperature fell to -5 at dawn. Tolerance is .5 kg. Utilisation was 5%.",
       "expected": "unsupported",
       "axis": "unsupported"
     },
     {
       "claim": "No review is needed",
       "span": "Review in 6 weeks",
-      "source": "The patient attended on 12 March 2026. No fracture was found. Review in 6 weeks. Dose 5 mg daily. The scan may show early arthritis. Blood pressure was 120 over 80. Fee was 1,000 pounds, payable in 30 days. Dr Smith reviewed the left foot. Some patients reported mild swelling.",
+      "source": "The warehouse opened on 12 March 2026. No damage was found. Review in 6 weeks. Capacity is 5 kg per crate. The forecast may show higher demand. The gauge read 120 over 80. Fee was 1,000 pounds, payable in 30 days. Smith reviewed the left bay. Some depots reported mild delays. Loads were 5 kg and 10 g. The temperature fell to -5 at dawn. Tolerance is .5 kg. Utilisation was 5%.",
       "expected": "unsupported",
       "axis": "unsupported"
     },
@@ -272,6 +272,76 @@
       "source": "Revenue rose to 4.2 million pounds in the quarter. The board approved the budget on 3 February 2026. Churn fell below 2 percent. Hiring starts after the audit. The report suggests demand could recover.",
       "expected": "supported",
       "axis": "date_format"
+    },
+    {
+      "claim": "Loads were 10 kg and 5 g",
+      "span": "Loads were 5 kg and 10 g",
+      "source": "The warehouse opened on 12 March 2026. No damage was found. Review in 6 weeks. Capacity is 5 kg per crate. The forecast may show higher demand. The gauge read 120 over 80. Fee was 1,000 pounds, payable in 30 days. Smith reviewed the left bay. Some depots reported mild delays. Loads were 5 kg and 10 g. The temperature fell to -5 at dawn. Tolerance is .5 kg. Utilisation was 5%.",
+      "expected": "contradiction_risk",
+      "axis": "pairing"
+    },
+    {
+      "claim": "Loads were 10 g and 5 kg",
+      "span": "Loads were 5 kg and 10 g",
+      "source": "The warehouse opened on 12 March 2026. No damage was found. Review in 6 weeks. Capacity is 5 kg per crate. The forecast may show higher demand. The gauge read 120 over 80. Fee was 1,000 pounds, payable in 30 days. Smith reviewed the left bay. Some depots reported mild delays. Loads were 5 kg and 10 g. The temperature fell to -5 at dawn. Tolerance is .5 kg. Utilisation was 5%.",
+      "expected": "supported",
+      "axis": "pairing"
+    },
+    {
+      "claim": "Fee was 1000 dollars",
+      "span": "Fee was \u00a31,000",
+      "source": "Fee was \u00a31,000, payable in 30 days.",
+      "expected": "contradiction_risk",
+      "axis": "currency_symbol"
+    },
+    {
+      "claim": "Fee was 1000 pounds",
+      "span": "Fee was \u00a31,000",
+      "source": "Fee was \u00a31,000, payable in 30 days.",
+      "expected": "supported",
+      "axis": "currency_symbol"
+    },
+    {
+      "claim": "Capacity is 5 kg per crate",
+      "span": "Capacity is 5 per crate",
+      "source": "Capacity is 5 per crate.",
+      "expected": "contradiction_risk",
+      "axis": "unit_absent"
+    },
+    {
+      "claim": "The temperature fell to 5 at dawn",
+      "span": "The temperature fell to -5 at dawn",
+      "source": "The warehouse opened on 12 March 2026. No damage was found. Review in 6 weeks. Capacity is 5 kg per crate. The forecast may show higher demand. The gauge read 120 over 80. Fee was 1,000 pounds, payable in 30 days. Smith reviewed the left bay. Some depots reported mild delays. Loads were 5 kg and 10 g. The temperature fell to -5 at dawn. Tolerance is .5 kg. Utilisation was 5%.",
+      "expected": "contradiction_risk",
+      "axis": "sign"
+    },
+    {
+      "claim": "Tolerance is 5 kg",
+      "span": "Tolerance is .5 kg",
+      "source": "The warehouse opened on 12 March 2026. No damage was found. Review in 6 weeks. Capacity is 5 kg per crate. The forecast may show higher demand. The gauge read 120 over 80. Fee was 1,000 pounds, payable in 30 days. Smith reviewed the left bay. Some depots reported mild delays. Loads were 5 kg and 10 g. The temperature fell to -5 at dawn. Tolerance is .5 kg. Utilisation was 5%.",
+      "expected": "contradiction_risk",
+      "axis": "decimal"
+    },
+    {
+      "claim": "Tolerance is 0.5 kg",
+      "span": "Tolerance is .5 kg",
+      "source": "The warehouse opened on 12 March 2026. No damage was found. Review in 6 weeks. Capacity is 5 kg per crate. The forecast may show higher demand. The gauge read 120 over 80. Fee was 1,000 pounds, payable in 30 days. Smith reviewed the left bay. Some depots reported mild delays. Loads were 5 kg and 10 g. The temperature fell to -5 at dawn. Tolerance is .5 kg. Utilisation was 5%.",
+      "expected": "supported",
+      "axis": "decimal"
+    },
+    {
+      "claim": "Utilisation was 5 percent",
+      "span": "Utilisation was 5%",
+      "source": "The warehouse opened on 12 March 2026. No damage was found. Review in 6 weeks. Capacity is 5 kg per crate. The forecast may show higher demand. The gauge read 120 over 80. Fee was 1,000 pounds, payable in 30 days. Smith reviewed the left bay. Some depots reported mild delays. Loads were 5 kg and 10 g. The temperature fell to -5 at dawn. Tolerance is .5 kg. Utilisation was 5%.",
+      "expected": "supported",
+      "axis": "percent_format"
+    },
+    {
+      "claim": "Utilisation was 5 per cent",
+      "span": "Utilisation was 5%",
+      "source": "The warehouse opened on 12 March 2026. No damage was found. Review in 6 weeks. Capacity is 5 kg per crate. The forecast may show higher demand. The gauge read 120 over 80. Fee was 1,000 pounds, payable in 30 days. Smith reviewed the left bay. Some depots reported mild delays. Loads were 5 kg and 10 g. The temperature fell to -5 at dawn. Tolerance is .5 kg. Utilisation was 5%.",
+      "expected": "supported",
+      "axis": "percent_format"
     }
   ]
 }
