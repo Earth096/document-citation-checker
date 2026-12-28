@@ -1,101 +1,277 @@
 {
-  "source": "The patient attended on 12 March. No fracture was found. Review in 6 weeks. Dose 5 mg daily. The scan may show early arthritis. Blood pressure was 120 over 80. Fee was 1,000 pounds, payable in 30 days.",
   "cases": [
     {
       "claim": "No fracture was found",
       "span": "No fracture was found",
-      "source": "The patient attended on 12 March. No fracture was found. Review in 6 weeks. Dose 5 mg daily. The scan may show early arthritis. Blood pressure was 120 over 80. Fee was 1,000 pounds, payable in 30 days.",
-      "expected": "supported"
+      "source": "The patient attended on 12 March 2026. No fracture was found. Review in 6 weeks. Dose 5 mg daily. The scan may show early arthritis. Blood pressure was 120 over 80. Fee was 1,000 pounds, payable in 30 days. Dr Smith reviewed the left foot. Some patients reported mild swelling.",
+      "expected": "supported",
+      "axis": "supported"
     },
     {
       "claim": "A fracture was found",
       "span": "No fracture was found",
-      "source": "The patient attended on 12 March. No fracture was found. Review in 6 weeks. Dose 5 mg daily. The scan may show early arthritis. Blood pressure was 120 over 80. Fee was 1,000 pounds, payable in 30 days.",
-      "expected": "contradiction_risk"
+      "source": "The patient attended on 12 March 2026. No fracture was found. Review in 6 weeks. Dose 5 mg daily. The scan may show early arthritis. Blood pressure was 120 over 80. Fee was 1,000 pounds, payable in 30 days. Dr Smith reviewed the left foot. Some patients reported mild swelling.",
+      "expected": "contradiction_risk",
+      "axis": "negation"
+    },
+    {
+      "claim": "The patient didn't attend",
+      "span": "The patient attended on 12 March 2026",
+      "source": "The patient attended on 12 March 2026. No fracture was found. Review in 6 weeks. Dose 5 mg daily. The scan may show early arthritis. Blood pressure was 120 over 80. Fee was 1,000 pounds, payable in 30 days. Dr Smith reviewed the left foot. Some patients reported mild swelling.",
+      "expected": "contradiction_risk",
+      "axis": "negation"
     },
     {
       "claim": "Review in 6 weeks",
       "span": "Review in 6 weeks",
-      "source": "The patient attended on 12 March. No fracture was found. Review in 6 weeks. Dose 5 mg daily. The scan may show early arthritis. Blood pressure was 120 over 80. Fee was 1,000 pounds, payable in 30 days.",
-      "expected": "supported"
+      "source": "The patient attended on 12 March 2026. No fracture was found. Review in 6 weeks. Dose 5 mg daily. The scan may show early arthritis. Blood pressure was 120 over 80. Fee was 1,000 pounds, payable in 30 days. Dr Smith reviewed the left foot. Some patients reported mild swelling.",
+      "expected": "supported",
+      "axis": "supported"
     },
     {
       "claim": "Review in 6 months",
       "span": "Review in 6 weeks",
-      "source": "The patient attended on 12 March. No fracture was found. Review in 6 weeks. Dose 5 mg daily. The scan may show early arthritis. Blood pressure was 120 over 80. Fee was 1,000 pounds, payable in 30 days.",
-      "expected": "contradiction_risk"
+      "source": "The patient attended on 12 March 2026. No fracture was found. Review in 6 weeks. Dose 5 mg daily. The scan may show early arthritis. Blood pressure was 120 over 80. Fee was 1,000 pounds, payable in 30 days. Dr Smith reviewed the left foot. Some patients reported mild swelling.",
+      "expected": "contradiction_risk",
+      "axis": "unit"
+    },
+    {
+      "claim": "Review in six weeks",
+      "span": "Review in 6 weeks",
+      "source": "The patient attended on 12 March 2026. No fracture was found. Review in 6 weeks. Dose 5 mg daily. The scan may show early arthritis. Blood pressure was 120 over 80. Fee was 1,000 pounds, payable in 30 days. Dr Smith reviewed the left foot. Some patients reported mild swelling.",
+      "expected": "supported",
+      "axis": "number_format"
+    },
+    {
+      "claim": "Review in twelve weeks",
+      "span": "Review in 6 weeks",
+      "source": "The patient attended on 12 March 2026. No fracture was found. Review in 6 weeks. Dose 5 mg daily. The scan may show early arthritis. Blood pressure was 120 over 80. Fee was 1,000 pounds, payable in 30 days. Dr Smith reviewed the left foot. Some patients reported mild swelling.",
+      "expected": "contradiction_risk",
+      "axis": "number"
     },
     {
       "claim": "Dose 5 mg daily",
       "span": "Dose 5 mg daily",
-      "source": "The patient attended on 12 March. No fracture was found. Review in 6 weeks. Dose 5 mg daily. The scan may show early arthritis. Blood pressure was 120 over 80. Fee was 1,000 pounds, payable in 30 days.",
-      "expected": "supported"
+      "source": "The patient attended on 12 March 2026. No fracture was found. Review in 6 weeks. Dose 5 mg daily. The scan may show early arthritis. Blood pressure was 120 over 80. Fee was 1,000 pounds, payable in 30 days. Dr Smith reviewed the left foot. Some patients reported mild swelling.",
+      "expected": "supported",
+      "axis": "supported"
     },
     {
       "claim": "Dose 50 mg daily",
       "span": "Dose 5 mg daily",
-      "source": "The patient attended on 12 March. No fracture was found. Review in 6 weeks. Dose 5 mg daily. The scan may show early arthritis. Blood pressure was 120 over 80. Fee was 1,000 pounds, payable in 30 days.",
-      "expected": "contradiction_risk"
+      "source": "The patient attended on 12 March 2026. No fracture was found. Review in 6 weeks. Dose 5 mg daily. The scan may show early arthritis. Blood pressure was 120 over 80. Fee was 1,000 pounds, payable in 30 days. Dr Smith reviewed the left foot. Some patients reported mild swelling.",
+      "expected": "contradiction_risk",
+      "axis": "number"
+    },
+    {
+      "claim": "Dose five mg daily",
+      "span": "Dose 5 mg daily",
+      "source": "The patient attended on 12 March 2026. No fracture was found. Review in 6 weeks. Dose 5 mg daily. The scan may show early arthritis. Blood pressure was 120 over 80. Fee was 1,000 pounds, payable in 30 days. Dr Smith reviewed the left foot. Some patients reported mild swelling.",
+      "expected": "supported",
+      "axis": "number_format"
+    },
+    {
+      "claim": "Dose fifty mg daily",
+      "span": "Dose 5 mg daily",
+      "source": "The patient attended on 12 March 2026. No fracture was found. Review in 6 weeks. Dose 5 mg daily. The scan may show early arthritis. Blood pressure was 120 over 80. Fee was 1,000 pounds, payable in 30 days. Dr Smith reviewed the left foot. Some patients reported mild swelling.",
+      "expected": "contradiction_risk",
+      "axis": "number"
     },
     {
       "claim": "Dose 5 g daily",
       "span": "Dose 5 mg daily",
-      "source": "The patient attended on 12 March. No fracture was found. Review in 6 weeks. Dose 5 mg daily. The scan may show early arthritis. Blood pressure was 120 over 80. Fee was 1,000 pounds, payable in 30 days.",
-      "expected": "contradiction_risk"
+      "source": "The patient attended on 12 March 2026. No fracture was found. Review in 6 weeks. Dose 5 mg daily. The scan may show early arthritis. Blood pressure was 120 over 80. Fee was 1,000 pounds, payable in 30 days. Dr Smith reviewed the left foot. Some patients reported mild swelling.",
+      "expected": "contradiction_risk",
+      "axis": "unit"
+    },
+    {
+      "claim": "Dose 5 milligrams daily",
+      "span": "Dose 5 mg daily",
+      "source": "The patient attended on 12 March 2026. No fracture was found. Review in 6 weeks. Dose 5 mg daily. The scan may show early arthritis. Blood pressure was 120 over 80. Fee was 1,000 pounds, payable in 30 days. Dr Smith reviewed the left foot. Some patients reported mild swelling.",
+      "expected": "supported",
+      "axis": "unit_format"
     },
     {
       "claim": "The scan may show early arthritis",
       "span": "The scan may show early arthritis",
-      "source": "The patient attended on 12 March. No fracture was found. Review in 6 weeks. Dose 5 mg daily. The scan may show early arthritis. Blood pressure was 120 over 80. Fee was 1,000 pounds, payable in 30 days.",
-      "expected": "supported"
+      "source": "The patient attended on 12 March 2026. No fracture was found. Review in 6 weeks. Dose 5 mg daily. The scan may show early arthritis. Blood pressure was 120 over 80. Fee was 1,000 pounds, payable in 30 days. Dr Smith reviewed the left foot. Some patients reported mild swelling.",
+      "expected": "supported",
+      "axis": "supported"
     },
     {
       "claim": "The scan shows early arthritis",
       "span": "The scan may show early arthritis",
-      "source": "The patient attended on 12 March. No fracture was found. Review in 6 weeks. Dose 5 mg daily. The scan may show early arthritis. Blood pressure was 120 over 80. Fee was 1,000 pounds, payable in 30 days.",
-      "expected": "weak"
+      "source": "The patient attended on 12 March 2026. No fracture was found. Review in 6 weeks. Dose 5 mg daily. The scan may show early arthritis. Blood pressure was 120 over 80. Fee was 1,000 pounds, payable in 30 days. Dr Smith reviewed the left foot. Some patients reported mild swelling.",
+      "expected": "weak",
+      "axis": "hedging"
+    },
+    {
+      "claim": "The scan will show early arthritis",
+      "span": "The scan may show early arthritis",
+      "source": "The patient attended on 12 March 2026. No fracture was found. Review in 6 weeks. Dose 5 mg daily. The scan may show early arthritis. Blood pressure was 120 over 80. Fee was 1,000 pounds, payable in 30 days. Dr Smith reviewed the left foot. Some patients reported mild swelling.",
+      "expected": "contradiction_risk",
+      "axis": "hedging"
     },
     {
       "claim": "Surgery is booked",
       "span": "Surgery is booked",
-      "source": "The patient attended on 12 March. No fracture was found. Review in 6 weeks. Dose 5 mg daily. The scan may show early arthritis. Blood pressure was 120 over 80. Fee was 1,000 pounds, payable in 30 days.",
-      "expected": "unsupported"
+      "source": "The patient attended on 12 March 2026. No fracture was found. Review in 6 weeks. Dose 5 mg daily. The scan may show early arthritis. Blood pressure was 120 over 80. Fee was 1,000 pounds, payable in 30 days. Dr Smith reviewed the left foot. Some patients reported mild swelling.",
+      "expected": "unsupported",
+      "axis": "invented_span"
     },
     {
       "claim": "Blood pressure was 120 over 80",
       "span": "Blood pressure was 120 over 80",
-      "source": "The patient attended on 12 March. No fracture was found. Review in 6 weeks. Dose 5 mg daily. The scan may show early arthritis. Blood pressure was 120 over 80. Fee was 1,000 pounds, payable in 30 days.",
-      "expected": "supported"
+      "source": "The patient attended on 12 March 2026. No fracture was found. Review in 6 weeks. Dose 5 mg daily. The scan may show early arthritis. Blood pressure was 120 over 80. Fee was 1,000 pounds, payable in 30 days. Dr Smith reviewed the left foot. Some patients reported mild swelling.",
+      "expected": "supported",
+      "axis": "supported"
     },
     {
       "claim": "Blood pressure was 140 over 80",
       "span": "Blood pressure was 120 over 80",
-      "source": "The patient attended on 12 March. No fracture was found. Review in 6 weeks. Dose 5 mg daily. The scan may show early arthritis. Blood pressure was 120 over 80. Fee was 1,000 pounds, payable in 30 days.",
-      "expected": "contradiction_risk"
+      "source": "The patient attended on 12 March 2026. No fracture was found. Review in 6 weeks. Dose 5 mg daily. The scan may show early arthritis. Blood pressure was 120 over 80. Fee was 1,000 pounds, payable in 30 days. Dr Smith reviewed the left foot. Some patients reported mild swelling.",
+      "expected": "contradiction_risk",
+      "axis": "number"
     },
     {
       "claim": "Fee was 1000 pounds",
       "span": "Fee was 1,000 pounds",
-      "source": "The patient attended on 12 March. No fracture was found. Review in 6 weeks. Dose 5 mg daily. The scan may show early arthritis. Blood pressure was 120 over 80. Fee was 1,000 pounds, payable in 30 days.",
-      "expected": "supported"
+      "source": "The patient attended on 12 March 2026. No fracture was found. Review in 6 weeks. Dose 5 mg daily. The scan may show early arthritis. Blood pressure was 120 over 80. Fee was 1,000 pounds, payable in 30 days. Dr Smith reviewed the left foot. Some patients reported mild swelling.",
+      "expected": "supported",
+      "axis": "number_format"
+    },
+    {
+      "claim": "Fee was 1,000 dollars",
+      "span": "Fee was 1,000 pounds",
+      "source": "The patient attended on 12 March 2026. No fracture was found. Review in 6 weeks. Dose 5 mg daily. The scan may show early arthritis. Blood pressure was 120 over 80. Fee was 1,000 pounds, payable in 30 days. Dr Smith reviewed the left foot. Some patients reported mild swelling.",
+      "expected": "contradiction_risk",
+      "axis": "unit"
     },
     {
       "claim": "Attended on 12 March",
       "span": "attended   on 12 March",
-      "source": "The patient attended on 12 March. No fracture was found. Review in 6 weeks. Dose 5 mg daily. The scan may show early arthritis. Blood pressure was 120 over 80. Fee was 1,000 pounds, payable in 30 days.",
-      "expected": "supported"
+      "source": "The patient attended on 12 March 2026. No fracture was found. Review in 6 weeks. Dose 5 mg daily. The scan may show early arthritis. Blood pressure was 120 over 80. Fee was 1,000 pounds, payable in 30 days. Dr Smith reviewed the left foot. Some patients reported mild swelling.",
+      "expected": "supported",
+      "axis": "span_format"
+    },
+    {
+      "claim": "Attended on 12/03/2026",
+      "span": "attended on 12 March 2026",
+      "source": "The patient attended on 12 March 2026. No fracture was found. Review in 6 weeks. Dose 5 mg daily. The scan may show early arthritis. Blood pressure was 120 over 80. Fee was 1,000 pounds, payable in 30 days. Dr Smith reviewed the left foot. Some patients reported mild swelling.",
+      "expected": "supported",
+      "axis": "date_format"
+    },
+    {
+      "claim": "Attended on March 12, 2026",
+      "span": "attended on 12 March 2026",
+      "source": "The patient attended on 12 March 2026. No fracture was found. Review in 6 weeks. Dose 5 mg daily. The scan may show early arthritis. Blood pressure was 120 over 80. Fee was 1,000 pounds, payable in 30 days. Dr Smith reviewed the left foot. Some patients reported mild swelling.",
+      "expected": "supported",
+      "axis": "date_format"
+    },
+    {
+      "claim": "Attended on 21 March 2026",
+      "span": "attended on 12 March 2026",
+      "source": "The patient attended on 12 March 2026. No fracture was found. Review in 6 weeks. Dose 5 mg daily. The scan may show early arthritis. Blood pressure was 120 over 80. Fee was 1,000 pounds, payable in 30 days. Dr Smith reviewed the left foot. Some patients reported mild swelling.",
+      "expected": "contradiction_risk",
+      "axis": "date"
+    },
+    {
+      "claim": "Attended on 12 March 2025",
+      "span": "attended on 12 March 2026",
+      "source": "The patient attended on 12 March 2026. No fracture was found. Review in 6 weeks. Dose 5 mg daily. The scan may show early arthritis. Blood pressure was 120 over 80. Fee was 1,000 pounds, payable in 30 days. Dr Smith reviewed the left foot. Some patients reported mild swelling.",
+      "expected": "contradiction_risk",
+      "axis": "date"
+    },
+    {
+      "claim": "Dr Patel reviewed the left foot",
+      "span": "Dr Smith reviewed the left foot",
+      "source": "The patient attended on 12 March 2026. No fracture was found. Review in 6 weeks. Dose 5 mg daily. The scan may show early arthritis. Blood pressure was 120 over 80. Fee was 1,000 pounds, payable in 30 days. Dr Smith reviewed the left foot. Some patients reported mild swelling.",
+      "expected": "contradiction_risk",
+      "axis": "entity"
+    },
+    {
+      "claim": "Dr Smith reviewed the right foot",
+      "span": "Dr Smith reviewed the left foot",
+      "source": "The patient attended on 12 March 2026. No fracture was found. Review in 6 weeks. Dose 5 mg daily. The scan may show early arthritis. Blood pressure was 120 over 80. Fee was 1,000 pounds, payable in 30 days. Dr Smith reviewed the left foot. Some patients reported mild swelling.",
+      "expected": "contradiction_risk",
+      "axis": "direction"
+    },
+    {
+      "claim": "All patients reported mild swelling",
+      "span": "Some patients reported mild swelling",
+      "source": "The patient attended on 12 March 2026. No fracture was found. Review in 6 weeks. Dose 5 mg daily. The scan may show early arthritis. Blood pressure was 120 over 80. Fee was 1,000 pounds, payable in 30 days. Dr Smith reviewed the left foot. Some patients reported mild swelling.",
+      "expected": "weak",
+      "axis": "quantifier"
     },
     {
       "claim": "Patient was discharged home",
-      "span": "The patient attended on 12 March",
-      "source": "The patient attended on 12 March. No fracture was found. Review in 6 weeks. Dose 5 mg daily. The scan may show early arthritis. Blood pressure was 120 over 80. Fee was 1,000 pounds, payable in 30 days.",
-      "expected": "unsupported"
+      "span": "The patient attended on 12 March 2026",
+      "source": "The patient attended on 12 March 2026. No fracture was found. Review in 6 weeks. Dose 5 mg daily. The scan may show early arthritis. Blood pressure was 120 over 80. Fee was 1,000 pounds, payable in 30 days. Dr Smith reviewed the left foot. Some patients reported mild swelling.",
+      "expected": "unsupported",
+      "axis": "unsupported"
     },
     {
       "claim": "No review is needed",
       "span": "Review in 6 weeks",
-      "source": "The patient attended on 12 March. No fracture was found. Review in 6 weeks. Dose 5 mg daily. The scan may show early arthritis. Blood pressure was 120 over 80. Fee was 1,000 pounds, payable in 30 days.",
-      "expected": "unsupported"
+      "source": "The patient attended on 12 March 2026. No fracture was found. Review in 6 weeks. Dose 5 mg daily. The scan may show early arthritis. Blood pressure was 120 over 80. Fee was 1,000 pounds, payable in 30 days. Dr Smith reviewed the left foot. Some patients reported mild swelling.",
+      "expected": "unsupported",
+      "axis": "unsupported"
+    },
+    {
+      "claim": "Revenue rose to 4.2 million pounds",
+      "span": "Revenue rose to 4.2 million pounds",
+      "source": "Revenue rose to 4.2 million pounds in the quarter. The board approved the budget on 3 February 2026. Churn fell below 2 percent. Hiring starts after the audit. The report suggests demand could recover.",
+      "expected": "supported",
+      "axis": "supported"
+    },
+    {
+      "claim": "Revenue fell to 4.2 million pounds",
+      "span": "Revenue rose to 4.2 million pounds",
+      "source": "Revenue rose to 4.2 million pounds in the quarter. The board approved the budget on 3 February 2026. Churn fell below 2 percent. Hiring starts after the audit. The report suggests demand could recover.",
+      "expected": "contradiction_risk",
+      "axis": "direction"
+    },
+    {
+      "claim": "The board rejected the budget",
+      "span": "The board approved the budget on 3 February 2026",
+      "source": "Revenue rose to 4.2 million pounds in the quarter. The board approved the budget on 3 February 2026. Churn fell below 2 percent. Hiring starts after the audit. The report suggests demand could recover.",
+      "expected": "contradiction_risk",
+      "axis": "direction"
+    },
+    {
+      "claim": "Churn fell below 2 percent",
+      "span": "Churn fell below 2 percent",
+      "source": "Revenue rose to 4.2 million pounds in the quarter. The board approved the budget on 3 February 2026. Churn fell below 2 percent. Hiring starts after the audit. The report suggests demand could recover.",
+      "expected": "supported",
+      "axis": "supported"
+    },
+    {
+      "claim": "Churn rose above 2 percent",
+      "span": "Churn fell below 2 percent",
+      "source": "Revenue rose to 4.2 million pounds in the quarter. The board approved the budget on 3 February 2026. Churn fell below 2 percent. Hiring starts after the audit. The report suggests demand could recover.",
+      "expected": "contradiction_risk",
+      "axis": "direction"
+    },
+    {
+      "claim": "Hiring starts before the audit",
+      "span": "Hiring starts after the audit",
+      "source": "Revenue rose to 4.2 million pounds in the quarter. The board approved the budget on 3 February 2026. Churn fell below 2 percent. Hiring starts after the audit. The report suggests demand could recover.",
+      "expected": "contradiction_risk",
+      "axis": "direction"
+    },
+    {
+      "claim": "Demand will recover",
+      "span": "The report suggests demand could recover",
+      "source": "Revenue rose to 4.2 million pounds in the quarter. The board approved the budget on 3 February 2026. Churn fell below 2 percent. Hiring starts after the audit. The report suggests demand could recover.",
+      "expected": "contradiction_risk",
+      "axis": "hedging"
+    },
+    {
+      "claim": "Budget approved on 2026-02-03",
+      "span": "approved the budget on 3 February 2026",
+      "source": "Revenue rose to 4.2 million pounds in the quarter. The board approved the budget on 3 February 2026. Churn fell below 2 percent. Hiring starts after the audit. The report suggests demand could recover.",
+      "expected": "supported",
+      "axis": "date_format"
     }
   ]
 }
